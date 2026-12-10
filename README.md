@@ -1,6 +1,5 @@
 # Demo
-Learning and practice
-<br>
+Learning and practice <br>
 Author - Motasim Sadik <br>
-Steady at Kurigram Govt. College, Kurigram
+Steady at Kurigram Govt. College, Kurigram <br>
 
